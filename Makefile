@@ -27,7 +27,7 @@ deps:
 install-lint:
 	@if ! [ -x "$(GOBIN)/golangci-lint" ]; then \
 	  echo "Installing golangci-lint..."; \
-	  curl -sSfL https://raw.githubusercontent.com/golangci/golangci-lint/master/install.sh | sh -s -- -b $(GOBIN) v2.1.6; \
+	  curl -sSfL https://raw.githubusercontent.com/golangci/golangci-lint/master/install.sh | sh -s -- -b $(GOBIN) v2.15.0; \
 	else \
 	  echo "golangci-lint already installed"; \
 	fi
