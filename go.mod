@@ -2,7 +2,7 @@ module github.com/redhat-best-practices-for-k8s/privileged-daemonset
 
 go 1.27
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	k8s.io/api v0.37.3
